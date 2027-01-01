@@ -1,0 +1,5 @@
+# Files to keep out of GitHub
+.venv/
+__pycache__/
+.pytest_cache/
+data/

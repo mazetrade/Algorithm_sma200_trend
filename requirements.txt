@@ -1,0 +1,7 @@
+# Python packages used by the project
+pandas
+yfinance
+matplotlib
+numpy
+pytest
+ib_async
